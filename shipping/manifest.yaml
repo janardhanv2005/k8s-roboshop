@@ -9,15 +9,15 @@ data:
 
 ---
 
-apiVersion: v1
-kind: Secret
-metadata:
-  name: shipping
-  namespace: roboshop
-type: Opaque
-data:
-  DB_USER: "c2hpcHBpbmc="
-  DB_PASSWORD: "Um9ib1Nob3BAMQ=="
+# apiVersion: v1
+# kind: Secret
+# metadata:
+#   name: shipping
+#   namespace: roboshop
+# type: Opaque
+# data:
+#   DB_USER: "c2hpcHBpbmc="
+#   DB_PASSWORD: "Um9ib1Nob3BAMQ=="
 
 ---
 
@@ -39,7 +39,7 @@ spec:
       tier: backend
   template:
     metadata:
-      name: shipping
+      #name: shipping
       labels:
         project: roboshop
         component: shipping
@@ -58,8 +58,8 @@ spec:
         envFrom:
         - configMapRef:
             name: shipping
-        - secretRef:
-            name: shipping
+        # - secretRef:
+        #     name: shipping
 
 
 ---
