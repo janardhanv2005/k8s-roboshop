@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
       - name: redis
-        image: redis::7.4.12
+        image: redis:7.4.12
         resources:
           requests:
             cpu: "100m"
