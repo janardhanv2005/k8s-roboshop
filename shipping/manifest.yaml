@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: shipping-config
+  name: shipping
   namespace: roboshop
 data:
   CART_ENDPOINT: "cart:8080"
@@ -12,7 +12,7 @@ data:
 apiVersion: v1
 kind: Secret
 metadata:
-  name: shipping-secret
+  name: shipping
   namespace: roboshop
 data:
   DB_USER: c2hpcHBpbmc=
@@ -47,18 +47,18 @@ spec:
       containers:
       - name: shipping
         image: 25050809/shipping:1.0.0
-        resources:
-          requests:
-            cpu: "50m"
-            memory: "128Mi"
-          limits:
-            cpu: "75m"
-            memory: "256Mi"
+        # resources:
+        #   requests:
+        #     cpu: "50m"
+        #     memory: "128Mi"
+        #   limits:
+        #     cpu: "75m"
+        #     memory: "256Mi"
         envFrom:
         - configMapRef:
-            name: shipping-config
+            name: shipping
         - secretRef:
-            name: shipping-secret
+            name: shipping
 
 
 ---
