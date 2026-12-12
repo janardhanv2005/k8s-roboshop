@@ -17,7 +17,8 @@ kind: Secret
 metadata:
   name: payment
   namespace: roboshop
-data:
+type: Opaque
+stringData:
   AMQP_USER: cm9ib3Nob3A=
   AMQP_PASS: cm9ib3Nob3AxMjM=
 
