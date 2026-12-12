@@ -27,11 +27,11 @@ spec:
         image: 25050809/mongodb:1.0.0
         resources:
           requests:
-            cpu: "50m"
-            memory: "64mi"
+            cpu: "100m"
+            memory: "128Mi"
           requests:
-            cpu: "75m"
-            memory: "128mi"
+            cpu: "100m"
+            memory: "128Mi"
           ports:
             containerPort: 80
 
