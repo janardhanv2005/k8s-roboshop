@@ -32,8 +32,8 @@ spec:
           requests:
             cpu: "100m"
             memory: "128Mi"
-          ports:
-            containerPort: 80
+        ports:
+          containerPort: 80
 
 ---
 
