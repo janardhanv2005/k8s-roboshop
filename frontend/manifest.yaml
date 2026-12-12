@@ -32,11 +32,6 @@ spec:
         #   limits:
         #     cpu: "75m"
         #     memory: "256Mi"
-        envFrom:
-        - configMapRef:
-            name: frontend
-        - secretRef:
-            name: frontend
 
 
 ---
