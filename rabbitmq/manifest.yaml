@@ -2,6 +2,7 @@ apiVersion: v1
 kind: Secret
 metadata:
   name: rabbitmq
+  namespace: roboshop
   labels:
 type: Opaque
 stringData:
@@ -36,13 +37,13 @@ spec:
       containers:
       - name: rabbitmq
         image: rabbitmq:3.13
-        resources:
-          requests:
-            cpu: "50m"
-            memory: "128Mi"
-          requests:
-            cpu: "50m"
-            memory: "256Mi"
+        # resources:
+        #   requests:
+        #     cpu: "50m"
+        #     memory: "128Mi"
+        #   requests:
+        #     cpu: "50m"
+        #     memory: "256Mi"
         envFrom:
         - secretRef:
             name: rabbitmq
@@ -53,6 +54,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: rabbitmq
+  namespace: roboshop
 spec:
   selector:
     project: roboshop

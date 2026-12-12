@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Secret
 metadata:
   name: mysql
-  labels:
+  namespace: roboshop
 type: Opaque
 data:
   MYSQL_ALLOW_EMPTY_PASSWORD: eWVz
@@ -54,6 +54,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: mysql
+  namespace: roboshop
 spec:
   selector:
     project: roboshop
