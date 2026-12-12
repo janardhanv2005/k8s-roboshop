@@ -15,7 +15,7 @@ metadata:
   name: shipping
   namespace: roboshop
 type: Opaque
-stringData:
+data:
   DB_USER: c2hpcHBpbmc=
   DB_PASSWORD: Um9ib1Nob3BAMQ==
 
