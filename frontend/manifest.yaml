@@ -16,7 +16,6 @@ spec:
       tier: frontend
   template:
     metadata:
-      name: frontend
       labels:
         project: roboshop
         component: frontend

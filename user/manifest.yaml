@@ -27,7 +27,6 @@ spec:
       tier: backend
   template:
     metadata:
-      name: user
       labels:
         project: roboshop
         component: user

@@ -28,7 +28,6 @@ spec:
       tier: db
   template:
     metadata:
-      name: rabbitmq
       labels:
         project: roboshop
         component: rabbitmq

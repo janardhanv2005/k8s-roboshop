@@ -42,7 +42,6 @@ spec:
       tier: backend
   template:
     metadata:
-      name: payment
       labels:
         project: roboshop
         component: payment

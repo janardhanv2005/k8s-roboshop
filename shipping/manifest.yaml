@@ -39,7 +39,6 @@ spec:
       tier: backend
   template:
     metadata:
-      #name: shipping
       labels:
         project: roboshop
         component: shipping

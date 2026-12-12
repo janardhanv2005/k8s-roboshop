@@ -26,7 +26,6 @@ spec:
       tier: backend
   template:
     metadata:
-      name: cart
       labels:
         project: roboshop
         component: cart

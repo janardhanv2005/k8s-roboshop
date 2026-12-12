@@ -27,7 +27,6 @@ spec:
       tier: db
   template:
     metadata:
-      name: mysql
       labels:
         project: roboshop
         component: mysql
