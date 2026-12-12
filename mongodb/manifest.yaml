@@ -19,7 +19,7 @@ spec:
       name: mongodb
       labels:
         project: roboshop
-        environment: mongodb
+        component: mongodb
         tier: db
     spec:
       containers:
