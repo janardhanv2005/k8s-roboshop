@@ -41,6 +41,31 @@ spec:
           limits:
             cpu: "75m"
             memory: "256Mi"
+        # 1. Allows up to 2 minutes (24 * 5s) for slow startup
+        startupProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          failureThreshold: 30
+          periodSeconds: 10
+
+        # 2. Controls when traffic is routed to the Pod
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          failureThreshold: 1
+          periodSeconds: 10
+          initialDelaySeconds: 5
+
+        # 3. Restarts the container if it becomes deadlocked
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          failureThreshold: 1
+          periodSeconds: 10
+
         envFrom:
         - configMapRef:
             name: catalogue
